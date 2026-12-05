@@ -1,0 +1,29 @@
+# Debian 13 (Trixie) for Orange Pi Zero 2W
+
+This repository provides a custom **Debian 13 (Trixie)** image for the **Orange Pi Zero 2W** single-board computer.
+
+The image is built using the official Orange Pi build system, with minor modifications to support Debian 13 (Trixie) instead of the default Debian 12 (Bookworm) base.
+
+## Build System
+
+The image is based on the official Orange Pi build framework:
+
+[orangepi-build](https://github.com/orangepi-xunlong/orangepi-build)
+
+Some adjustments have been made to the build scripts and configuration to enable building against Debian 13 (Trixie).
+
+## Target Hardware
+
+- **Board:** Orange Pi Zero 2W
+- **Operating System:** Debian 13 (Trixie)
+- **Architecture:** ARM64 (aarch64)
+
+## Disclaimer
+
+This is a community-maintained build. It is not an official Orange Pi Debian release.
+
+Use it at your own risk. Hardware compatibility and stability may vary depending on the image version.
+
+## License
+
+The build system is based on the official [Orange Pi build framework](https://github.com/orangepi-xunlong/orangepi-build). Please refer to its repository for licensing information.
